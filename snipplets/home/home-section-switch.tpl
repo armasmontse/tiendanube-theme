@@ -1416,15 +1416,9 @@ a.NT-produc-seemore:hover {
 		<div id="carrucon" class="containerflex-carrucel carrucel-container-index">
 
 			<div class="block12 carrucel-container carrucel-aparecer">
-				<a class="nodrag" href="https://mx.shopenzacta.com/productos/alfa-yakunaah/">
-					<img class="visibledesk image_carrousel_main" src="https://enzactamedia.enzacta.com/shopenzacta/img/261101_Banner_SH_Yakunaah_desk.jpg" loading="eager" fetchpriority="high" alt="Enzacta| Producto del mes">
-					<img class="visibledevice image_carrousel_main" src="https://enzactamedia.enzacta.com/shopenzacta/img/261101_Banner_SH_Yakunaah_mob.jpg" loading="eager" fetchpriority="high" alt="Enzacta | Producto del mes">
-				</a>
-			</div>
-			<div class="block12 carrucel-container carrucel-aparecer">
 				<a class="nodrag" href="https://mx.shopenzacta.com/productos/alfa-pxp-royals1">
-					<img class="visibledesk image_carrousel_main" src="https://enzactamedia.enzacta.com/shopenzacta/img/261023_Banner_SH_Royale_desk.jpg" loading="eager" fetchpriority="high" alt="Enzacta | Royale, nueva presentación.">
-					<img class="visibledevice image_carrousel_main" src="https://enzactamedia.enzacta.com/shopenzacta/img/261023_Banner_SH_Royale_mob.jpg" loading="eager" fetchpriority="high" alt="Enzacta | Royale, nueva presentación.">
+					<img class="visibledesk image_carrousel_main" src="https://enzactamedia.enzacta.com/shopenzacta/img/261201_Banner_SH_Royale_desk2.jpg" loading="eager" fetchpriority="high" alt="Enzacta | Producto del mes">
+					<img class="visibledevice image_carrousel_main" src="https://enzactamedia.enzacta.com/shopenzacta/img/261201_Banner_SH_Royale_mob2.jpg" loading="eager" fetchpriority="high" alt="Enzacta | Producto del mes">
 				</a>
 			</div>
 			<div class="block12 carrucel-container carrucel-desaparecer">
@@ -1466,18 +1460,6 @@ a.NT-produc-seemore:hover {
 							<div class="dotsc">
 								<div class="innerbackdot"></div>
 								<div class="innerdots"></div>
-							</div>
-						</td>
-						<td class="dotscs">
-							<div class="innerdotc_pause">
-								<svg viewBox="0 0 20 20">
-									<path class="st0" d="M6.8,3.9h0c1.1,0,2,.9,2,2v8.3c0,1.1-.9,2-2,2h0c-1.1,0-2-.9-2-2V5.8c0-1.1.9-2,2-2Z"/>
-									<rect class="st0" x="11.8" y="3.9" width="4" height="12.3" rx="2" ry="2"/>
-								</svg>
-							</div>
-							<div class="dotsc">
-								<div class="innerdots"></div>
-								<div class="innerbackdot"></div>
 							</div>
 						</td>
 						<td class="dotscs">
@@ -1572,18 +1554,6 @@ a.NT-produc-seemore:hover {
 					<div class="dotsc">
 						<div class="innerbackdot"></div>
 						<div class="innerdots"></div>
-					</div>
-				</td>
-				<td class="dotscs">
-					<div class="innerdotc_pause">
-						<svg viewBox="0 0 20 20">
-							<path class="st0" d="M6.8,3.9h0c1.1,0,2,.9,2,2v8.3c0,1.1-.9,2-2,2h0c-1.1,0-2-.9-2-2V5.8c0-1.1.9-2,2-2Z"/>
-							<rect class="st0" x="11.8" y="3.9" width="4" height="12.3" rx="2" ry="2"/>
-						</svg>
-					</div>
-					<div class="dotsc">
-						<div class="innerdots"></div>
-						<div class="innerbackdot"></div>
 					</div>
 				</td>
 				<td class="dotscs">
@@ -2025,7 +1995,7 @@ a.NT-produc-seemore:hover {
 						<div class="carousel-promotional-tag wellness-tag">WELLNESS</div>
 						
 						<a href="https://mx.shopenzacta.com/productos/alfa-pxp-royals1" target="_blank">
-							<img alt="Enzacta | Royale, nueva presentación." class="carousel-promotional-image-item" src="https://enzactamedia.enzacta.com/shopenzacta/img/261103__Royale30.png">
+							<img alt="Enzacta | Royale, nueva presentación." class="carousel-promotional-image-item" src="https://enzactamedia.enzacta.com/shopenzacta/img/261201__Royale__month.png">
 						</a>
 						
 						<div class="product-promotional-icon-container">
@@ -2297,7 +2267,7 @@ a.NT-produc-seemore:hover {
 						<div class="carousel-promotional-tag vitality-tag">VITALITY</div>
 						
 						<a href="https://mx.shopenzacta.com/productos/alfa-yakunaah/" target="_blank">
-							<img alt="ENZACTA | alfa YAKUNAAH - Nueva presentación" class="carousel-promotional-image-item" src="https://enzactamedia.enzacta.com/shopenzacta/img/261103_YakunaahNew_badge_v2.png">
+							<img alt="ENZACTA | alfa YAKUNAAH - Nueva presentación" class="carousel-promotional-image-item" src="https://enzactamedia.enzacta.com/shopenzacta/img/261201_Yakunaah_New.png">
 						</a>
 
 						<div class="product-promotional-icon-container">
